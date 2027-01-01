@@ -1,8 +1,12 @@
 # Engineering Intelligence: Adopting AI in Everyday EPC Work
 
 **IIT Delhi Executive Programme** <br>
-**Duration:** 2 days, 12 instructional hours, 09:00 to 16:30 <br>
-**Audience:** Managers in engineering, procurement, project controls and construction <br>
+**Organizer:** Arpit Agrawal <br>
+**Instructors:** Arpit Agrawal and Rajdip Nayek, Department of Applied Mechanics, IIT Delhi <br>
+**Tentative dates:** 5 and 6 January 2027 (Tuesday and Wednesday) <br>
+**Duration:** 2 days, 12 instructional hours (session timings to be confirmed) <br>
+**Mode:** In person, at the Bechtel office in Gurugram <br>
+**Participants:** 15 Bechtel managers <br>
 **Background needed:** None. No coding, no prompting, no mathematics.
 
 > **AI assists. Humans decide.** Each session starts with one question a manager would ask, and returns to it at the end.
@@ -11,13 +15,29 @@
 
 ## Contents
 
+- [What you will be able to do](#outcomes)
 - [Day 1: From AI output to better meetings](#day-1)
 - [Day 2: From one tool to everyday use](#day-2)
 - [How to use the materials](#how-to-use)
+- [Certificate](#certificate)
+
+---
+
+<h2 id="outcomes">What you will be able to do</h2>
+
+- Explain in plain language how an AI solution combines a model, controlled documents, business rules and human approval.
+- Explain why the wording of an AI output can vary while the facts in a tested solution stay the same.
+- Use comment trackers, risk dashboards, cited answers and categorised reports to run better meetings and reviews.
+- Check AI outputs in proportion to the stakes.
+- Show the value of a solution with a simple before and after comparison.
+- Respond constructively to your team's concerns about AI.
+- Take one solution back to your team with a one-page plan and a clear first step.
 
 ---
 
 <h2 id="day-1">Day 1: From AI output to better meetings</h2>
+
+**Tuesday, 5 January 2027 (tentative)**
 
 | # | Time | Session | Slides | Tutorial and handouts |
 |---|------|---------|:------:|-----------------------|
@@ -32,6 +52,8 @@
 | S5 | 15:15 – 16:30 | **Predictions in project controls** <br> *The dashboard says high risk, but my site lead says all is fine. Whom do I back?* | [PDF](Lectures/S05_Predictions_in_project_controls.pdf) | [Activity: Call it first](Activities/A05_Call_It_First.pdf) <br> Tutorial 4: The look-ahead review (in session) |
 
 <h2 id="day-2">Day 2: From one tool to everyday use</h2>
+
+**Wednesday, 6 January 2027 (tentative)**
 
 | # | Time | Session | Slides | Tutorial and handouts |
 |---|------|---------|:------:|-----------------------|
@@ -54,4 +76,10 @@
 2. Items marked **in session**, and the role cards for Tutorials 3, 4 and 7, are handed out in the room.
 3. For the Tutorial 3 tracker, download the zip and extract all of it first. The **Open evidence** links in Excel need the `T03_Evidence` folder beside the tracker.
 
-*All companies, people, documents and values in these materials are fictional. Technical values are invented for teaching and must not be used for design or construction.*
+<h2 id="certificate">Certificate</h2>
+
+Participants with full attendance receive an IIT Delhi Certificate of Participation, subject to IIT Delhi CEP processes.
+
+---
+
+*All companies, people, documents and values in the slides and exercises are fictional, and no Bechtel information is used. Technical values are invented for teaching and must not be used for design or construction.*
